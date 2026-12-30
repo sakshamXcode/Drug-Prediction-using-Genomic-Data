@@ -1,3 +1,5 @@
+<img src=".github/banner.webp" alt="Drug response prediction from genomic data" width="100%">
+
 # Drug Response Prediction from Genomic Data
 
 ## 🔬 Project Overview
