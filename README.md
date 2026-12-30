@@ -20,10 +20,23 @@ This project focuses on building an **Artificial Neural Network (ANN)** to predi
 - Model predicts the most suitable drug based on ANN output (highest softmax probability)
 - Displays prediction confidence and top-5 ranked drugs
 
-## 🛠 Architecture
-```
-Frontend (Next.js) → FastAPI Backend → Preprocessing Pipeline → ANN Model → Predicted Drug Response
-```
+## How it works
+
+From a cell line’s genes to the drugs that fit best.
+
+<a href=".github/flow.svg"><picture><source media="(max-width: 600px)" srcset=".github/flow-phone.svg"><img src=".github/flow.svg" width="100%" alt="How Drug response works: Enter gene data, then Adds two ratios, then Same units, then Neural network, then Best drug, then Cancer data, then Training"></picture></a>
+
+<details><summary>The same steps in words, with the files that do them</summary>
+
+1. **Enter gene data.** Pathway, gene, effect and p-values. <sub>you</sub> [`page.js`](drug-predictor-frontend-nextJS/src/app/page.js)
+2. **Adds two ratios.** Worked out in the form, Next.js. <sub>screen</sub> [`page.js`](drug-predictor-frontend-nextJS/src/app/page.js)
+3. **Same units.** One-hot and scaling, as in training. <sub>server</sub> [`app.py`](drug-predictor-backend/app.py)
+4. **Neural network.** Keras, one chance per drug. <sub>Model</sub> [`app.py`](drug-predictor-backend/app.py)
+5. **Best drug.** How sure it is, and the top five. <sub>screen</sub> [`page.js`](drug-predictor-frontend-nextJS/src/app/page.js)
+6. **Cancer data.** GDSC, genes and drug response. <sub>data</sub> [`PGX_NEW.ipynb`](drug-predictor-backend/PGX_NEW.ipynb)
+7. **Training.** A notebook saves model and scaler. <sub>Notebook</sub> [`PGX_NEW.ipynb`](drug-predictor-backend/PGX_NEW.ipynb) → step 3
+
+</details>
 
 ## ⚙️ Training Pipeline Summary
 - **Preprocessing:**
