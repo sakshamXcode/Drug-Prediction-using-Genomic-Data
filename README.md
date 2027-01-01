@@ -20,11 +20,19 @@ This project focuses on building an **Artificial Neural Network (ANN)** to predi
 - Model predicts the most suitable drug based on ANN output (highest softmax probability)
 - Displays prediction confidence and top-5 ranked drugs
 
+## See it at work
+
+<picture><source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset=".github/film-phone-still.webp"><source media="(prefers-reduced-motion: reduce)" srcset=".github/film-still.webp"><source media="(max-width: 600px)" srcset=".github/film-phone.webp"><img src=".github/film.webp" width="100%" alt="Drug response. What: A neural net reads the gene data of cancer cells from a lab and ranks the drugs that should work best on them. Why: The same cancer can need different drugs, because the genes are different. Trying them all in a lab takes long. How: 1. Describe the tumour cells. Which gene is changed, which pathway it belongs to, and how strong the effect was. 2. A neural net compares them. It learned from real cell lines and how they answered to drugs. 3. Not one answer, but five. The best drug, how sure the model is, and what came close."></picture>
+
+## Who it is for
+
+<picture><source media="(max-width: 600px)" srcset=".github/use-phone.svg"><img src=".github/use.svg" width="100%" alt="Who it is for. A student of bioinformatics who wants to see the whole way from data to prediction. A researcher with many candidates who needs an idea which drug to test first. A developer who wants to put a Keras model behind a web page."></picture>
+
 ## How it works
 
 From a cell line’s genes to the drugs that fit best.
 
-<a href=".github/flow.svg"><picture><source media="(max-width: 600px)" srcset=".github/flow-phone.svg"><img src=".github/flow.svg" width="100%" alt="How Drug response works: Enter gene data, then Adds two ratios, then Same units, then Neural network, then Best drug, then Cancer data, then Training"></picture></a>
+<picture><source media="(max-width: 600px)" srcset=".github/flow-phone.svg"><img src=".github/flow.svg" width="100%" alt="How Drug response works: Enter gene data, then Adds two ratios, then Same units, then Neural network, then Best drug, then Cancer data, then Training. One example, A changed ARHGAP29 gene: 1. Pathway “Apoptosis regulation”, gene “ARHGAP29_mut”, and ten numbers from the lab. 2. The page works out two ratios by itself. 3. Words become columns, numbers get the scale used in training. 4. The net gives every drug a chance. 5. Uprosertib, 77.3%. Next comes vinblastine with 8.4%."></picture>
 
 <details><summary>The same steps in words, with the files that do them</summary>
 
